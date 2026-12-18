@@ -1,4 +1,16 @@
-"""Evaluate the saved candidate on the held-out test; never train or tune."""
+"""Étape d'évaluation du modèle candidat sur le jeu de test figé.
+
+Ce script :
+1. Vérifie l'intégrité SHA-256 de `models/candidate.joblib` et
+   `data/splits/test.csv` par rapport à `registry/candidate.json` ;
+2. Évalue le modèle sur `test.csv` avec le seuil fixé sur validation (sans
+   jamais réentraîner ni ajuster le seuil) ;
+3. Compare le F1-score à une baseline majoritaire et enregistre les métriques
+   dans `reports/metrics.json`.
+
+Commande :
+    python src/evaluate.py
+"""
 
 
 from __future__ import annotations

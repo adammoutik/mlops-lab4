@@ -1,4 +1,18 @@
-"""Apply an F1 gate, keep a versioned candidate and promote accepted models."""
+"""Étape d'enregistrement et Quality Gate du modèle dans le registre local.
+
+Ce script :
+1. Vérifie la cohérence SHA-256 entre `registry/candidate.json` et
+   `reports/metrics.json` ;
+2. Applique le gate de validation (`f1 >= gate_f1` et `f1 > baseline_f1`) ;
+3. Versionne le modèle dans `models/churn_model_<run_id>.joblib` et met à jour
+   l'historique `registry/metadata.json` ;
+4. En cas de succès, promeut le modèle via `models/model.joblib`,
+   `registry/current_model.txt` et `registry/current_model.json`. En cas de
+   refus, retourne le code de sortie 1.
+
+Commande :
+    python src/register.py --gate-f1 0.70
+"""
 
 
 

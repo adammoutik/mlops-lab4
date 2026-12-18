@@ -1,4 +1,14 @@
-"""Shared paths and helpers for the lab."""
+"""Module utilitaire partagé pour le pipeline MLOps.
+
+Centralise :
+- les chemins du projet (`ROOT`, `MODELS_DIR`, `REGISTRY_DIR`, `SPLITS_DIR`,
+  `CANDIDATE_PATH`, `CANDIDATE_METADATA_PATH`, `TEST_PATH`, `METRICS_PATH`) ;
+- les listes de colonnes (`NUM_COLS`, `CAT_COLS`, `FEATURES`, `TARGET`) ;
+- les fonctions d'aide `read_json`, `write_json` et `sha256`.
+
+Ce module est importé par `train.py`, `evaluate.py` et `register.py` et suivi
+comme dépendance dans `dvc.yaml`.
+"""
 
 
 from __future__ import annotations

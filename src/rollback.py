@@ -1,4 +1,16 @@
-"""Restore an accepted model and its metadata in the local lab registry."""
+"""Restauration d'une version précédente validée dans le registre local.
+
+Ce script :
+1. Lit l'historique `registry/metadata.json` des modèles acceptés par le gate ;
+2. Restaure soit le modèle précédent accepté, soit une version cible donnée
+   via `--target <nom_fichier.joblib>` ;
+3. Resynchronise `models/model.joblib`, `registry/current_model.txt`,
+   `registry/current_model.json` et `registry/train_stats.json`.
+
+Commandes :
+    python src/rollback.py
+    python src/rollback.py --target churn_model_<run_id>.joblib
+"""
 
 
 from __future__ import annotations

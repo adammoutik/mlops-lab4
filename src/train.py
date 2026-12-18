@@ -1,4 +1,18 @@
-"""Train a candidate and tune its decision threshold on validation data only."""
+"""Étape d'entraînement et de sélection du seuil du pipeline MLOps.
+
+Ce script :
+1. Charge `data/processed.csv` et vérifie la présence des colonnes et classes ;
+2. Découpe le dataset en `train` (60 %), `validation` (15 %) et `test` (25 %)
+   dans `data/splits/` ;
+3. Entraîne un pipeline scikit-learn (`StandardScaler` + `OneHotEncoder` +
+   `LogisticRegression`) uniquement sur `train` ;
+4. Sélectionne le seuil de décision maximisant le F1 sur `validation` ;
+5. Sauvegarde `models/candidate.joblib`, `registry/candidate.json` et
+   `registry/train_stats.json`.
+
+Commande :
+    python src/train.py --version v1 --seed 42
+"""
 
 
 from __future__ import annotations

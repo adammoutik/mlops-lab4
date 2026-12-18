@@ -5,8 +5,8 @@ stages:
     deps:
     - path: src/generate_data.py
       hash: md5
-      md5: 2fa47eb59a193abd8b2c89952807be95
-      size: 5626
+      md5: 7d5af011238b8a31442560631fa8b489
+      size: 5564
     outs:
     - path: data/raw.csv
       hash: md5
@@ -37,12 +37,12 @@ stages:
       size: 27933
     - path: src/pipeline_utils.py
       hash: md5
-      md5: 9fa68a4d3cf5235ef97bfcf4b50f7a32
-      size: 1164
+      md5: 173d252052f74f6b3212c59fc71d070f
+      size: 1608
     - path: src/train.py
       hash: md5
-      md5: 7cb32de887b0d00dd1479e42922705b4
-      size: 4932
+      md5: 7394439da451ace789665fa03adcb0d2
+      size: 5500
     outs:
     - path: data/splits
       hash: md5
@@ -55,7 +55,7 @@ stages:
       size: 3601
     - path: registry/candidate.json
       hash: md5
-      md5: 743e4fa7e650a1d405d54efcf7632383
+      md5: b61c6cff947a87e4caef7b30e909f0a9
       size: 836
     - path: registry/train_stats.json
       hash: md5
@@ -74,18 +74,18 @@ stages:
       size: 3601
     - path: registry/candidate.json
       hash: md5
-      md5: 743e4fa7e650a1d405d54efcf7632383
+      md5: b61c6cff947a87e4caef7b30e909f0a9
       size: 836
     - path: src/evaluate.py
       hash: md5
-      md5: 9da5f6ecb8cfd60186f49c08aa8ed37e
-      size: 2652
+      md5: 4c1d3b04e1e5a1729693ff6fc093bedf
+      size: 3084
     - path: src/pipeline_utils.py
       hash: md5
-      md5: 9fa68a4d3cf5235ef97bfcf4b50f7a32
-      size: 1164
+      md5: 173d252052f74f6b3212c59fc71d070f
+      size: 1608
     outs:
     - path: reports/metrics.json
       hash: md5
-      md5: 86629b7dcfc68af5ef15fe956732ab5f
+      md5: 7de7416d429f17e5545b84d76d6431f4
       size: 653
